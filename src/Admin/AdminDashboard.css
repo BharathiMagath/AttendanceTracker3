@@ -1,0 +1,128 @@
+/* src/Admin/AdminDashboard.css */
+
+/* General Dashboard Container */
+.admin-dashboard-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9; /* Light background for the dashboard body */
+    min-height: 100vh;
+    color: #333;
+    display: flex; /* Make it a flex container to allow header and main to stack */
+    flex-direction: column;
+}
+
+/* Header/Navbar */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px; /* Reduced padding slightly for a tighter look */
+    background-color: #005eff; /* Primary Blue */
+    color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* Slightly stronger shadow */
+    flex-shrink: 0;
+}
+
+.dashboard-logo {
+    font-size: 26px; /* Slightly larger logo */
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Navigation Container - Use flexbox for spacing */
+.dashboard-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between the navigation elements */
+}
+
+/* --- Navigation Button Styling --- */
+
+/* Style for non-button links (like Class Setup, Timetable) */
+.dashboard-nav a {
+    /* Reset base styles */
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    
+    /* Button look and feel */
+    padding: 8px 15px;
+    border-radius: 6px; /* Smoother corners */
+    font-weight: 500;
+    font-size: 15px;
+    
+    /* Hover/Focus effect */
+    transition: background-color 0.3s, box-shadow 0.3s;
+    background-color: transparent; /* Initially transparent background */
+    border: 1px solid transparent; /* Keeps layout stable on hover */
+}
+
+/* Button Styling (for Class Setup, Assign Duties, etc. inside the header) */
+.dashboard-nav button:not(.logout-btn) {
+    /* Inherit base button style properties */
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Consistent Hover State for all Nav Items */
+.dashboard-nav a:hover,
+.dashboard-nav button:not(.logout-btn):hover {
+    background-color: rgba(255, 255, 255, 0.15); /* Light overlay on hover */
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3); /* Subtle inner border/glow */
+}
+
+/* Active/Current View Hint (Optional - if your JS tracks the active route) */
+.dashboard-nav a.active {
+    background-color: #0047b3; /* Darker blue background for active link */
+    font-weight: 600;
+}
+
+/* Logout Button - Distinctive and Highlighting */
+.logout-btn {
+    background-color: #ff4d4d; /* Red for logout */
+    color: white;
+    border: 1px solid #ff4d4d;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+    font-weight: 600;
+}
+
+.logout-btn:hover {
+    background-color: #cc0000;
+    border-color: #cc0000;
+}
+
+
+/* Main Content Area */
+.dashboard-main {
+    flex-grow: 1; 
+    padding: 30px 40px; 
+    display: flex; 
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.welcome-heading {
+    font-size: 32px;
+    font-weight: 300;
+    margin: 0; 
+}
+
+.college-name-highlight {
+    font-weight: 600;
+    color: #005eff;
+}
+
+.task-summary {
+    color: #666;
+    margin-bottom: 0; 
+    font-size: 16px;
+}
